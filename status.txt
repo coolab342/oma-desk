@@ -1,0 +1,40 @@
+13:51:35 finished checks: one failure page served 6 of 8 remaining reads
+13:51:43 budget (App token, limit 15000): core 4097, graphql 9979, queue 15527, busy 32/32
+13:51:43 budget pace: 76 calls/min, 1 min to reset, slots allowed 32
+13:51:49 finished checks: one failure page served 10 of 13 remaining reads
+13:51:58 budget (App token, limit 15000): core 11524, graphql 9869, queue 15552, busy 32/32
+13:52:07 finished checks: one failure page served 9 of 12 remaining reads
+13:52:14 budget (App token, limit 15000): core 14994, graphql 9979, queue 15552, busy 32/32
+13:52:21 finished checks: one failure page served 12 of 14 remaining reads
+13:52:29 budget (App token, limit 15000): core 11487, graphql 9868, queue 15535, busy 32/32
+13:52:35 finished checks: one failure page served 8 of 11 remaining reads
+13:52:44 budget (App token, limit 15000): core 11430, graphql 9866, queue 15535, busy 31/32
+13:52:44 budget pace: 126 calls/min, 2 min to reset, slots allowed 32
+13:52:51 finished checks: one failure page served 4 of 7 remaining reads
+13:52:58 budget (App token, limit 15000): core 14895, graphql 9979, queue 15509, busy 32/32
+13:53:04 finished checks: one failure page served 4 of 6 remaining reads
+13:53:14 budget (App token, limit 15000): core 14875, graphql 9979, queue 15509, busy 32/32
+13:53:14 budget pace: 109 calls/min, 59 min to reset, slots allowed 32
+13:53:20 finished checks: one failure page served 4 of 5 remaining reads
+13:53:29 budget (App token, limit 15000): core 14866, graphql 9979, queue 15511, busy 32/32
+13:53:29 budget pace: 84 calls/min, 59 min to reset, slots allowed 32
+13:53:35 finished checks: one failure page served 4 of 9 remaining reads
+13:53:44 budget (App token, limit 15000): core 14826, graphql 9977, queue 15511, busy 32/32
+13:53:44 budget pace: 109 calls/min, 59 min to reset, slots allowed 32
+13:53:50 finished checks: one failure page served 6 of 7 remaining reads
+13:53:59 budget (App token, limit 15000): core 14788, graphql 9977, queue 15510, busy 32/32
+13:53:59 budget pace: 123 calls/min, 59 min to reset, slots allowed 32
+13:54:06 finished checks: one failure page served 10 of 10 remaining reads
+13:54:14 budget (App token, limit 15000): core 14754, graphql 9977, queue 15510, busy 32/32
+13:54:14 budget pace: 127 calls/min, 58 min to reset, slots allowed 32
+13:54:21 finished checks: one failure page served 5 of 7 remaining reads
+13:54:29 budget (App token, limit 15000): core 14999, graphql 9864, queue 15488, busy 32/32
+13:54:35 finished checks: one failure page served 12 of 18 remaining reads
+13:54:44 budget (App token, limit 15000): core 14982, graphql 9864, queue 15488, busy 32/32
+13:54:44 budget pace: 107 calls/min, 60 min to reset, slots allowed 32
+13:54:50 finished checks: one failure page served 9 of 9 remaining reads
+13:55:00 budget (App token, limit 15000): core 14593, graphql 9977, queue 15493, busy 29/32
+13:55:07 finished checks: one failure page served 6 of 12 remaining reads
+13:55:15 budget (App token, limit 15000): core 14554, graphql 9977, queue 15493, busy 32/32
+13:55:15 budget pace: 123 calls/min, 57 min to reset, slots allowed 32
+13:55:21 finished checks: one failure page served 4 of 9 remaining reads
